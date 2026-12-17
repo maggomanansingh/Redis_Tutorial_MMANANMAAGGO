@@ -1,0 +1,13 @@
+methods in redis :
+
+set => store single variable 
+set mein jo value save hoti hai voh update nahi ho sakti bss delete hoti hai
+
+hset => store oject
+hest ke case mein value update ho sakti hai
+
+hgetall => poora object aa jata hai
+
+hget => object mein se ek field lata hai
+hdel => object mein se ek field delete karta hai
+hexist => object mein ek field exist karti hai ya nahi
