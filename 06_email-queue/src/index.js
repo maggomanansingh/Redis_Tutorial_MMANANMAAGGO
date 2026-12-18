@@ -9,11 +9,7 @@ app.get("/redis" , async (req,res)=>{
     const reply = await redis.ping()
     res.json({redis:reply})
 })
-/*
-ya hum queue operations perform karenge and push aur pop dono side se ho sakta hai lef or Right
-lpush and lpop
-rpop rpush
-*/
+
 app.post('/emails', async(req , res)=>{
     const job = {
         to: req.body.to,

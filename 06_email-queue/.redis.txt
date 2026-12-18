@@ -1,13 +1,29 @@
-methods in redis :
+=============== We can use Redis as Queue =============== 
 
-set => store single variable 
-set mein jo value save hoti hai voh update nahi ho sakti bss delete hoti hai
+ya hum queue operations perform karenge and push aur pop dono side se ho sakta hai lef or Right
+operations on left side : lpush and lpop
+operations on right side : rpop rpush
 
-hset => store oject
-hest ke case mein value update ho sakti hai
+1. LPUSH (Left Push)
 
-hgetall => poora object aa jata hai
+List ke shuruat (left side) mein ek ya zyada elements add karta hai.
+• Syntax: LPUSH key value1 value2 ...
+• Example: Agar list fruits mein pehle se ["apple"] hai aur aap LPUSH fruits "mango" chalate hain, toh list ["mango", "apple"] ban jaayegi.
 
-hget => object mein se ek field lata hai
-hdel => object mein se ek field delete karta hai
-hexist => object mein ek field exist karti hai ya nahi
+2. RPUSH (Right Push)
+
+List ke aakhir (right side) mein ek ya zyada elements add karta hai.
+• Syntax: RPUSH key value1 value2 ...
+• Example: List ["mango", "apple"] mein RPUSH fruits "banana" chalane par list ["mango", "apple", "banana"] ban jaayegi.
+
+3. LPOP (Left Pop)
+
+List ke shuruat (left side) se pehla element hata deta hai (remove) aur us value ko return karta hai.
+• Syntax: LPOP key [count]
+• Example: List ["mango", "apple", "banana"] par LPOP fruits chalane se "mango" remove hoga aur list mein ["apple", "banana"] bachega.
+
+4. RPOP (Right Pop)
+
+List ke aakhir (right side) se aakhiri element hata deta hai (remove) aur us value ko return karta hai.
+• Syntax: RPOP key [count]
+• Example: List ["apple", "banana"] par RPOP fruits chalane se "banana" remove hoga aur list mein sirf ["apple"] bachega.

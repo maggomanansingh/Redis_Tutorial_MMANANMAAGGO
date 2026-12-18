@@ -1,0 +1,3 @@
+JOB loss : agar rpop hua aur kisi bhi wajha se mail sent nahi hui toh kuch nahi kar sakte (Retry)
+No Retry mechanism : There is no retry system in Redis queue
+No Praellel workers 
